@@ -5,7 +5,7 @@ Code, configuration and results for the manuscript
 > **A leakage-aware comparative study of deep neural networks and tree ensembles for imbalanced multiclass intrusion detection in IoT networks using CICIoT2023 and NetFlow-v3 datasets**
 > Mustapha Ismail Kwari, N. Rajkumar, C. Selvarathi, Rabiu Aliyu Abdulkadir and Muhammad Salahudeen Mansur. Submitted to *Scientific Reports* (2026).
 
-Archived release: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+Archived release v1.0.0: https://doi.org/10.5281/zenodo.24379372 (all versions: [![DOI](https://zenodo.org/badge/1464560970.svg)](https://doi.org/10.5281/zenodo.24379371))
 
 The repository contains the complete pipeline that produced every number, table and figure in the manuscript
 (1,024 runs, final audit PASS), the saved result tables, and a script that redraws the manuscript figures from
