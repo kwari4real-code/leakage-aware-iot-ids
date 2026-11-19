@@ -1,0 +1,38 @@
+{
+  "n_rows": 1288477,
+  "test_frac": 0.2,
+  "val_frac_of_rest": 0.2,
+  "stratify_on": "label",
+  "splits": {
+    "0": {
+      "sha256": "c5034ddbf1344513fc37ab72559f71a89fcaf17bbcaf1fea9ad6ae163fa494fd",
+      "n_train": 824624,
+      "n_val": 206157,
+      "n_test": 257696
+    },
+    "1": {
+      "sha256": "1e0b929ce8c364d9bd4cac0cf2db12b461350f8b09da7361ff700d4c8a15a0a1",
+      "n_train": 824624,
+      "n_val": 206157,
+      "n_test": 257696
+    },
+    "2": {
+      "sha256": "512671eb590368cbd6ab1aa9416b641a56181bd1c4e90031e24f484b96aceb30",
+      "n_train": 824624,
+      "n_val": 206157,
+      "n_test": 257696
+    },
+    "3": {
+      "sha256": "801330f5e095a3024095a0e014855f9bf71384256a6287db613b0e0b1d8c158d",
+      "n_train": 824624,
+      "n_val": 206157,
+      "n_test": 257696
+    },
+    "4": {
+      "sha256": "de312a1b8895ec4ecf3bce92c4d22e1f90f0779bbc8c1d45420bf2d2a796e43a",
+      "n_train": 824624,
+      "n_val": 206157,
+      "n_test": 257696
+    }
+  }
+}

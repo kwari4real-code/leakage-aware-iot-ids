@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+# raw datasets and large intermediate files are never committed
+*.parquet
+split_indices/

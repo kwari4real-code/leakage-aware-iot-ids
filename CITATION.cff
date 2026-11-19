@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article and this archived release."
+title: "Leakage-aware evaluation of multiclass IoT intrusion detection: code and results"
+version: 1.0.0
+date-released: 2026-11-17
+license: MIT
+repository-code: "https://github.com/kwari4real-code/leakage-aware-iot-ids"
+keywords:
+  - network intrusion detection
+  - Internet of Things
+  - data leakage
+  - class imbalance
+  - gradient boosting
+  - statistical validation
+authors:
+  - family-names: "Kwari"
+    given-names: "Mustapha Ismail"
+  - family-names: "Rajkumar"
+    given-names: "N."
+  - family-names: "Selvarathi"
+    given-names: "C."
+  - family-names: "Abdulkadir"
+    given-names: "Rabiu Aliyu"
+  - family-names: "Mansur"
+    given-names: "Muhammad Salahudeen"
+preferred-citation:
+  type: article
+  title: "A leakage-aware comparative study of deep neural networks and tree ensembles for imbalanced multiclass intrusion detection in IoT networks using CICIoT2023 and NetFlow-v3 datasets"
+  journal: "Scientific Reports"
+  year: 2026
+  authors:
+    - family-names: "Kwari"
+      given-names: "Mustapha Ismail"
+    - family-names: "Rajkumar"
+      given-names: "N."
+    - family-names: "Selvarathi"
+      given-names: "C."
+    - family-names: "Abdulkadir"
+      given-names: "Rabiu Aliyu"
+    - family-names: "Mansur"
+      given-names: "Muhammad Salahudeen"
