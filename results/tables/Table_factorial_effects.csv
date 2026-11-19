@@ -1,0 +1,121 @@
+Dataset,Response,Effect,Estimate [95% CI],p (Holm),|effect| >= 0.01,splits
+CICIoT2023,macro_f1,Depth (4 vs 2 layers),"-0.0082 [-0.0105, -0.0059]",6.97e-09,False,5
+CICIoT2023,macro_f1,Batch normalisation,"-0.0044 [-0.0066, -0.0021]",0.00155,False,5
+CICIoT2023,macro_f1,Dropout (0.3 vs 0),"-0.0153 [-0.0176, -0.0130]",2.23e-19,True,5
+CICIoT2023,macro_f1,SMOTE,"+0.0033 [+0.0010, +0.0055]",0.0232,False,5
+CICIoT2023,macro_f1,Depth × Batch normalisation,"-0.0001 [-0.0024, +0.0021]",0.903,False,5
+CICIoT2023,macro_f1,Depth × Dropout,"-0.0073 [-0.0096, -0.0050]",1.66e-07,False,5
+CICIoT2023,macro_f1,Depth × SMOTE,"+0.0012 [-0.0011, +0.0035]",0.583,False,5
+CICIoT2023,macro_f1,Batch normalisation × Dropout,"-0.0058 [-0.0081, -0.0035]",2.4e-05,False,5
+CICIoT2023,macro_f1,Batch normalisation × SMOTE,"+0.0017 [-0.0005, +0.0040]",0.399,False,5
+CICIoT2023,macro_f1,Dropout × SMOTE,"+0.0052 [+0.0029, +0.0075]",0.000134,False,5
+BoT-IoT,macro_f1,Depth (4 vs 2 layers),"+0.0012 [-0.0007, +0.0032]",1,False,5
+BoT-IoT,macro_f1,Batch normalisation,"+0.0003 [-0.0017, +0.0023]",1,False,5
+BoT-IoT,macro_f1,Dropout (0.3 vs 0),"-0.0064 [-0.0084, -0.0045]",1.3e-07,False,5
+BoT-IoT,macro_f1,SMOTE,"+0.0001 [-0.0018, +0.0021]",1,False,5
+BoT-IoT,macro_f1,Depth × Batch normalisation,"+0.0007 [-0.0013, +0.0026]",1,False,5
+BoT-IoT,macro_f1,Depth × Dropout,"-0.0017 [-0.0037, +0.0003]",0.773,False,5
+BoT-IoT,macro_f1,Depth × SMOTE,"-0.0001 [-0.0021, +0.0019]",1,False,5
+BoT-IoT,macro_f1,Batch normalisation × Dropout,"+0.0001 [-0.0019, +0.0020]",1,False,5
+BoT-IoT,macro_f1,Batch normalisation × SMOTE,"-0.0005 [-0.0024, +0.0015]",1,False,5
+BoT-IoT,macro_f1,Dropout × SMOTE,"+0.0003 [-0.0017, +0.0023]",1,False,5
+ToN-IoT,macro_f1,Depth (4 vs 2 layers),"-0.0007 [-0.0017, +0.0003]",0.826,False,5
+ToN-IoT,macro_f1,Batch normalisation,"+0.0005 [-0.0005, +0.0015]",0.853,False,5
+ToN-IoT,macro_f1,Dropout (0.3 vs 0),"-0.0043 [-0.0053, -0.0033]",3.81e-11,False,5
+ToN-IoT,macro_f1,SMOTE,"-0.0184 [-0.0194, -0.0174]",4.36e-44,True,5
+ToN-IoT,macro_f1,Depth × Batch normalisation,"+0.0007 [-0.0004, +0.0017]",0.826,False,5
+ToN-IoT,macro_f1,Depth × Dropout,"-0.0011 [-0.0022, -0.0001]",0.153,False,5
+ToN-IoT,macro_f1,Depth × SMOTE,"+0.0001 [-0.0009, +0.0011]",1,False,5
+ToN-IoT,macro_f1,Batch normalisation × Dropout,"-0.0013 [-0.0023, -0.0003]",0.0983,False,5
+ToN-IoT,macro_f1,Batch normalisation × SMOTE,"+0.0001 [-0.0009, +0.0011]",1,False,5
+ToN-IoT,macro_f1,Dropout × SMOTE,"-0.0021 [-0.0031, -0.0011]",0.000963,False,5
+UNSW-NB15,macro_f1,Depth (4 vs 2 layers),"-0.0036 [-0.0084, +0.0011]",0.521,False,5
+UNSW-NB15,macro_f1,Batch normalisation,"+0.0045 [-0.0003, +0.0092]",0.324,False,5
+UNSW-NB15,macro_f1,Dropout (0.3 vs 0),"-0.0152 [-0.0200, -0.0105]",2e-07,True,5
+UNSW-NB15,macro_f1,SMOTE,"+0.0027 [-0.0020, +0.0075]",0.778,False,5
+UNSW-NB15,macro_f1,Depth × Batch normalisation,"+0.0019 [-0.0029, +0.0066]",0.878,False,5
+UNSW-NB15,macro_f1,Depth × Dropout,"-0.0057 [-0.0105, -0.0010]",0.115,False,5
+UNSW-NB15,macro_f1,Depth × SMOTE,"+0.0062 [+0.0015, +0.0110]",0.0779,False,5
+UNSW-NB15,macro_f1,Batch normalisation × Dropout,"-0.0071 [-0.0118, -0.0023]",0.0339,False,5
+UNSW-NB15,macro_f1,Batch normalisation × SMOTE,"+0.0017 [-0.0031, +0.0064]",0.878,False,5
+UNSW-NB15,macro_f1,Dropout × SMOTE,"+0.0093 [+0.0045, +0.0140]",0.00214,False,5
+CICIoT2023,rare3_f1,Depth (4 vs 2 layers),"-0.0212 [-0.0265, -0.0159]",2.52e-10,True,5
+CICIoT2023,rare3_f1,Batch normalisation,"-0.0101 [-0.0154, -0.0048]",0.00192,True,5
+CICIoT2023,rare3_f1,Dropout (0.3 vs 0),"-0.0197 [-0.0250, -0.0144]",2.26e-09,True,5
+CICIoT2023,rare3_f1,SMOTE,"+0.0446 [+0.0393, +0.0499]",2.45e-24,True,5
+CICIoT2023,rare3_f1,Depth × Batch normalisation,"-0.0005 [-0.0058, +0.0048]",0.856,False,5
+CICIoT2023,rare3_f1,Depth × Dropout,"-0.0063 [-0.0116, -0.0010]",0.0626,False,5
+CICIoT2023,rare3_f1,Depth × SMOTE,"+0.0086 [+0.0033, +0.0139]",0.00964,False,5
+CICIoT2023,rare3_f1,Batch normalisation × Dropout,"-0.0025 [-0.0078, +0.0028]",0.713,False,5
+CICIoT2023,rare3_f1,Batch normalisation × SMOTE,"+0.0067 [+0.0014, +0.0120]",0.0589,False,5
+CICIoT2023,rare3_f1,Dropout × SMOTE,"+0.0310 [+0.0257, +0.0363]",1.13e-16,True,5
+BoT-IoT,rare3_f1,Depth (4 vs 2 layers),"+0.0008 [-0.0014, +0.0029]",1,False,5
+BoT-IoT,rare3_f1,Batch normalisation,"+0.0008 [-0.0014, +0.0030]",1,False,5
+BoT-IoT,rare3_f1,Dropout (0.3 vs 0),"-0.0066 [-0.0088, -0.0044]",8.9e-07,False,5
+BoT-IoT,rare3_f1,SMOTE,"+0.0001 [-0.0021, +0.0023]",1,False,5
+BoT-IoT,rare3_f1,Depth × Batch normalisation,"+0.0007 [-0.0015, +0.0029]",1,False,5
+BoT-IoT,rare3_f1,Depth × Dropout,"-0.0010 [-0.0032, +0.0012]",1,False,5
+BoT-IoT,rare3_f1,Depth × SMOTE,"-0.0000 [-0.0022, +0.0021]",1,False,5
+BoT-IoT,rare3_f1,Batch normalisation × Dropout,"+0.0001 [-0.0020, +0.0023]",1,False,5
+BoT-IoT,rare3_f1,Batch normalisation × SMOTE,"-0.0004 [-0.0026, +0.0017]",1,False,5
+BoT-IoT,rare3_f1,Dropout × SMOTE,"+0.0002 [-0.0020, +0.0024]",1,False,5
+ToN-IoT,rare3_f1,Depth (4 vs 2 layers),"-0.0026 [-0.0055, +0.0003]",0.444,False,5
+ToN-IoT,rare3_f1,Batch normalisation,"+0.0007 [-0.0022, +0.0036]",1,False,5
+ToN-IoT,rare3_f1,Dropout (0.3 vs 0),"-0.0136 [-0.0164, -0.0107]",7e-13,True,5
+ToN-IoT,rare3_f1,SMOTE,"-0.0578 [-0.0607, -0.0549]",9.85e-47,True,5
+ToN-IoT,rare3_f1,Depth × Batch normalisation,"+0.0017 [-0.0012, +0.0045]",0.973,False,5
+ToN-IoT,rare3_f1,Depth × Dropout,"-0.0033 [-0.0062, -0.0005]",0.162,False,5
+ToN-IoT,rare3_f1,Depth × SMOTE,"-0.0000 [-0.0029, +0.0028]",1,False,5
+ToN-IoT,rare3_f1,Batch normalisation × Dropout,"-0.0022 [-0.0051, +0.0006]",0.625,False,5
+ToN-IoT,rare3_f1,Batch normalisation × SMOTE,"-0.0005 [-0.0033, +0.0024]",1,False,5
+ToN-IoT,rare3_f1,Dropout × SMOTE,"-0.0081 [-0.0110, -0.0053]",2.73e-06,False,5
+UNSW-NB15,rare3_f1,Depth (4 vs 2 layers),"-0.0360 [-0.0509, -0.0210]",7.59e-05,True,5
+UNSW-NB15,rare3_f1,Batch normalisation,"+0.0078 [-0.0072, +0.0227]",0.913,False,5
+UNSW-NB15,rare3_f1,Dropout (0.3 vs 0),"-0.0405 [-0.0555, -0.0255]",9.74e-06,True,5
+UNSW-NB15,rare3_f1,SMOTE,"-0.0175 [-0.0325, -0.0026]",0.112,True,5
+UNSW-NB15,rare3_f1,Depth × Batch normalisation,"+0.0011 [-0.0138, +0.0161]",1,False,5
+UNSW-NB15,rare3_f1,Depth × Dropout,"-0.0298 [-0.0447, -0.0148]",0.00124,True,5
+UNSW-NB15,rare3_f1,Depth × SMOTE,"+0.0374 [+0.0225, +0.0524]",4.18e-05,True,5
+UNSW-NB15,rare3_f1,Batch normalisation × Dropout,"-0.0135 [-0.0285, +0.0014]",0.301,True,5
+UNSW-NB15,rare3_f1,Batch normalisation × SMOTE,"+0.0039 [-0.0110, +0.0189]",1,False,5
+UNSW-NB15,rare3_f1,Dropout × SMOTE,"+0.0204 [+0.0054, +0.0353]",0.0498,True,5
+CICIoT2023,balanced_accuracy,Depth (4 vs 2 layers),"-0.0058 [-0.0079, -0.0036]",1.06e-05,False,5
+CICIoT2023,balanced_accuracy,Batch normalisation,"-0.0034 [-0.0056, -0.0013]",0.0089,False,5
+CICIoT2023,balanced_accuracy,Dropout (0.3 vs 0),"-0.0117 [-0.0139, -0.0096]",3.1e-15,True,5
+CICIoT2023,balanced_accuracy,SMOTE,"+0.0093 [+0.0071, +0.0114]",2.32e-11,False,5
+CICIoT2023,balanced_accuracy,Depth × Batch normalisation,"+0.0003 [-0.0019, +0.0024]",1,False,5
+CICIoT2023,balanced_accuracy,Depth × Dropout,"-0.0053 [-0.0075, -0.0032]",3.84e-05,False,5
+CICIoT2023,balanced_accuracy,Depth × SMOTE,"+0.0005 [-0.0016, +0.0027]",1,False,5
+CICIoT2023,balanced_accuracy,Batch normalisation × Dropout,"-0.0049 [-0.0070, -0.0027]",0.000161,False,5
+CICIoT2023,balanced_accuracy,Batch normalisation × SMOTE,"+0.0018 [-0.0004, +0.0039]",0.313,False,5
+CICIoT2023,balanced_accuracy,Dropout × SMOTE,"+0.0040 [+0.0018, +0.0061]",0.00252,False,5
+BoT-IoT,balanced_accuracy,Depth (4 vs 2 layers),"+0.0011 [-0.0009, +0.0030]",1,False,5
+BoT-IoT,balanced_accuracy,Batch normalisation,"+0.0003 [-0.0017, +0.0022]",1,False,5
+BoT-IoT,balanced_accuracy,Dropout (0.3 vs 0),"-0.0039 [-0.0059, -0.0020]",0.00161,False,5
+BoT-IoT,balanced_accuracy,SMOTE,"+0.0050 [+0.0030, +0.0070]",3.79e-05,False,5
+BoT-IoT,balanced_accuracy,Depth × Batch normalisation,"+0.0002 [-0.0017, +0.0022]",1,False,5
+BoT-IoT,balanced_accuracy,Depth × Dropout,"-0.0018 [-0.0038, +0.0001]",0.538,False,5
+BoT-IoT,balanced_accuracy,Depth × SMOTE,"+0.0004 [-0.0016, +0.0024]",1,False,5
+BoT-IoT,balanced_accuracy,Batch normalisation × Dropout,"+0.0006 [-0.0014, +0.0026]",1,False,5
+BoT-IoT,balanced_accuracy,Batch normalisation × SMOTE,"-0.0008 [-0.0028, +0.0012]",1,False,5
+BoT-IoT,balanced_accuracy,Dropout × SMOTE,"+0.0003 [-0.0017, +0.0023]",1,False,5
+ToN-IoT,balanced_accuracy,Depth (4 vs 2 layers),"-0.0004 [-0.0013, +0.0006]",1,False,5
+ToN-IoT,balanced_accuracy,Batch normalisation,"+0.0004 [-0.0005, +0.0013]",1,False,5
+ToN-IoT,balanced_accuracy,Dropout (0.3 vs 0),"+0.0009 [-0.0000, +0.0018]",0.417,False,5
+ToN-IoT,balanced_accuracy,SMOTE,"+0.0115 [+0.0105, +0.0124]",1.01e-33,True,5
+ToN-IoT,balanced_accuracy,Depth × Batch normalisation,"+0.0002 [-0.0008, +0.0011]",1,False,5
+ToN-IoT,balanced_accuracy,Depth × Dropout,"-0.0005 [-0.0015, +0.0004]",1,False,5
+ToN-IoT,balanced_accuracy,Depth × SMOTE,"+0.0009 [-0.0001, +0.0018]",0.417,False,5
+ToN-IoT,balanced_accuracy,Batch normalisation × Dropout,"-0.0013 [-0.0022, -0.0003]",0.0645,False,5
+ToN-IoT,balanced_accuracy,Batch normalisation × SMOTE,"+0.0003 [-0.0006, +0.0012]",1,False,5
+ToN-IoT,balanced_accuracy,Dropout × SMOTE,"+0.0025 [+0.0016, +0.0035]",6.73e-06,False,5
+UNSW-NB15,balanced_accuracy,Depth (4 vs 2 layers),"-0.0116 [-0.0180, -0.0052]",0.00359,True,5
+UNSW-NB15,balanced_accuracy,Batch normalisation,"-0.0003 [-0.0068, +0.0061]",1,False,5
+UNSW-NB15,balanced_accuracy,Dropout (0.3 vs 0),"-0.0139 [-0.0203, -0.0074]",0.000443,True,5
+UNSW-NB15,balanced_accuracy,SMOTE,"+0.1851 [+0.1787, +0.1916]",1.54e-56,True,5
+UNSW-NB15,balanced_accuracy,Depth × Batch normalisation,"-0.0022 [-0.0086, +0.0042]",1,False,5
+UNSW-NB15,balanced_accuracy,Depth × Dropout,"-0.0099 [-0.0163, -0.0035]",0.0152,False,5
+UNSW-NB15,balanced_accuracy,Depth × SMOTE,"+0.0121 [+0.0056, +0.0185]",0.00261,True,5
+UNSW-NB15,balanced_accuracy,Batch normalisation × Dropout,"-0.0037 [-0.0101, +0.0027]",1,False,5
+UNSW-NB15,balanced_accuracy,Batch normalisation × SMOTE,"-0.0012 [-0.0076, +0.0052]",1,False,5
+UNSW-NB15,balanced_accuracy,Dropout × SMOTE,"+0.0221 [+0.0157, +0.0285]",2.42e-08,True,5

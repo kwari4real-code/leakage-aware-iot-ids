@@ -1,0 +1,5 @@
+Dataset,Raw flows,Invalid rows removed,Exact duplicates removed,Unique flows,Ambiguous unique flows,Working set,Classes,Input features,Encoded features (split 0),Imbalance ratio (working set),Smallest class (unique flows)
+UNSW-NB15,2365424,0,960324,1405100,2374,297749,10,45,130,1369.9,Worms (146)
+BoT-IoT,16933808,0,15370493,1563315,14019,622399,5,45,99,446.4,Theft (448)
+ToN-IoT,27520260,0,21813431,5706829,379170,1350225,10,45,147,70.7,"Ransomware (2,830)"
+CICIoT2023,45019243,1000,24013569,21004674,1152840,1288384,34,39,41,41.8,"UPLOADING_ATTACK (1,196)"

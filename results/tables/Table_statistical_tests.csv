@@ -1,0 +1,115 @@
+Family,Dataset,Group,A,B,Δ macro-F1 (A − B) [95% CI],p (corrected t),p (Holm),Significant (Holm),|Δ| >= 0.01,McNemar p<0.05 (splits),splits
+models,UNSW-NB15,vs MLP-D,LR,MLP-D,"-0.0755 [-0.1028, -0.0482]",0.00154,0.00617,True,True,5.0,5
+models,UNSW-NB15,vs MLP-D,DT,MLP-D,"+0.0688 [+0.0309, +0.1066]",0.00725,0.0218,True,True,5.0,5
+models,UNSW-NB15,vs MLP-D,RF,MLP-D,"+0.1068 [+0.0826, +0.1310]",0.000255,0.00153,True,True,5.0,5
+models,UNSW-NB15,vs MLP-D,XGBoost,MLP-D,"+0.0844 [+0.0595, +0.1094]",0.000716,0.00358,True,True,5.0,5
+models,UNSW-NB15,vs MLP-D,LightGBM,MLP-D,"+0.0772 [+0.0657, +0.0888]",4.98e-05,0.000349,True,True,5.0,5
+models,UNSW-NB15,vs MLP-D,MLP-S,MLP-D,"-0.0255 [-0.0911, +0.0401]",0.341,0.683,False,True,4.0,5
+models,UNSW-NB15,vs MLP-D,MLP-S-wide,MLP-D,"+0.0010 [-0.0235, +0.0256]",0.912,0.912,False,False,3.0,5
+models,UNSW-NB15,depth at matched size,MLP-D,MLP-S-wide,"-0.0010 [-0.0256, +0.0235]",0.912,0.912,False,False,3.0,5
+models,BoT-IoT,vs MLP-D,LR,MLP-D,"-0.1038 [-0.1227, -0.0849]",0.000108,0.000754,True,True,5.0,5
+models,BoT-IoT,vs MLP-D,DT,MLP-D,"+0.0200 [+0.0070, +0.0331]",0.0131,0.0392,True,True,5.0,5
+models,BoT-IoT,vs MLP-D,RF,MLP-D,"+0.0267 [+0.0148, +0.0387]",0.00344,0.0156,True,True,5.0,5
+models,BoT-IoT,vs MLP-D,XGBoost,MLP-D,"+0.0276 [+0.0160, +0.0393]",0.00276,0.0156,True,True,5.0,5
+models,BoT-IoT,vs MLP-D,LightGBM,MLP-D,"+0.0245 [+0.0143, +0.0347]",0.0026,0.0156,True,True,5.0,5
+models,BoT-IoT,vs MLP-D,MLP-S,MLP-D,"-0.0104 [-0.0248, +0.0041]",0.118,0.237,False,True,4.0,5
+models,BoT-IoT,vs MLP-D,MLP-S-wide,MLP-D,"-0.0071 [-0.0202, +0.0060]",0.206,0.237,False,False,5.0,5
+models,BoT-IoT,depth at matched size,MLP-D,MLP-S-wide,"+0.0071 [-0.0060, +0.0202]",0.206,0.206,False,False,5.0,5
+models,ToN-IoT,vs MLP-D,LR,MLP-D,"-0.0408 [-0.0435, -0.0381]",1.99e-06,1.39e-05,True,True,5.0,5
+models,ToN-IoT,vs MLP-D,DT,MLP-D,"-0.0044 [-0.0073, -0.0014]",0.0147,0.0442,True,False,5.0,5
+models,ToN-IoT,vs MLP-D,RF,MLP-D,"+0.0039 [+0.0024, +0.0054]",0.0019,0.0076,True,False,5.0,5
+models,ToN-IoT,vs MLP-D,XGBoost,MLP-D,"+0.0044 [+0.0033, +0.0056]",0.000498,0.00249,True,False,5.0,5
+models,ToN-IoT,vs MLP-D,LightGBM,MLP-D,"+0.0041 [+0.0031, +0.0051]",0.000362,0.00217,True,False,5.0,5
+models,ToN-IoT,vs MLP-D,MLP-S,MLP-D,"-0.0038 [-0.0077, +0.0001]",0.0546,0.109,False,False,5.0,5
+models,ToN-IoT,vs MLP-D,MLP-S-wide,MLP-D,"-0.0012 [-0.0057, +0.0032]",0.49,0.49,False,False,4.0,5
+models,ToN-IoT,depth at matched size,MLP-D,MLP-S-wide,"+0.0012 [-0.0032, +0.0057]",0.49,0.49,False,False,4.0,5
+models,CICIoT2023,vs MLP-D,LR,MLP-D,"-0.0798 [-0.0861, -0.0736]",3.79e-06,2.65e-05,True,True,5.0,5
+models,CICIoT2023,vs MLP-D,DT,MLP-D,"-0.0120 [-0.0217, -0.0022]",0.0271,0.0542,False,True,5.0,5
+models,CICIoT2023,vs MLP-D,RF,MLP-D,"+0.0133 [+0.0046, +0.0219]",0.0131,0.0392,True,True,5.0,5
+models,CICIoT2023,vs MLP-D,XGBoost,MLP-D,"+0.0262 [+0.0169, +0.0355]",0.00143,0.00603,True,True,5.0,5
+models,CICIoT2023,vs MLP-D,LightGBM,MLP-D,"+0.0269 [+0.0178, +0.0360]",0.00121,0.00603,True,True,5.0,5
+models,CICIoT2023,vs MLP-D,MLP-S,MLP-D,"-0.0176 [-0.0209, -0.0143]",0.000124,0.000744,True,True,5.0,5
+models,CICIoT2023,vs MLP-D,MLP-S-wide,MLP-D,"-0.0068 [-0.0163, +0.0027]",0.118,0.118,False,False,4.0,5
+models,CICIoT2023,depth at matched size,MLP-D,MLP-S-wide,"+0.0068 [-0.0027, +0.0163]",0.118,0.118,False,False,4.0,5
+imbalance,UNSW-NB15,lgbm,Class-weighted,No handling,"+0.0136 [+0.0047, +0.0225]",0.0134,0.0668,False,True,5.0,5
+imbalance,UNSW-NB15,lgbm,Random oversampling,No handling,"+0.0272 [+0.0093, +0.0451]",0.0135,0.0668,False,True,5.0,5
+imbalance,UNSW-NB15,lgbm,SMOTE,No handling,"+0.0070 [-0.0210, +0.0349]",0.526,1,False,False,5.0,5
+imbalance,UNSW-NB15,lgbm,Borderline-SMOTE,No handling,"+0.0151 [-0.0088, +0.0390]",0.155,0.464,False,True,5.0,5
+imbalance,UNSW-NB15,lgbm,SMOTENC,No handling,"+0.0045 [-0.0287, +0.0378]",0.725,1,False,False,5.0,5
+imbalance,UNSW-NB15,mlp_d,Class-weighted,No handling,"-0.0246 [-0.0410, -0.0082]",0.014,0.0842,False,True,5.0,5
+imbalance,UNSW-NB15,mlp_d,Focal loss,No handling,"-0.0060 [-0.0484, +0.0364]",0.714,1,False,False,4.0,5
+imbalance,UNSW-NB15,mlp_d,Random oversampling,No handling,"+0.0139 [-0.0250, +0.0528]",0.377,1,False,True,5.0,5
+imbalance,UNSW-NB15,mlp_d,SMOTE,No handling,"+0.0011 [-0.0197, +0.0219]",0.888,1,False,False,5.0,5
+imbalance,UNSW-NB15,mlp_d,Borderline-SMOTE,No handling,"+0.0038 [-0.0343, +0.0420]",0.794,1,False,False,5.0,5
+imbalance,UNSW-NB15,mlp_d,SMOTENC,No handling,"+0.0054 [-0.0191, +0.0298]",0.576,1,False,False,5.0,5
+imbalance,BoT-IoT,lgbm,Class-weighted,No handling,"-0.0427 [-0.0530, -0.0324]",0.000326,0.00163,True,True,5.0,5
+imbalance,BoT-IoT,lgbm,Random oversampling,No handling,"-0.0166 [-0.0286, -0.0047]",0.0181,0.0722,False,True,4.0,5
+imbalance,BoT-IoT,lgbm,SMOTE,No handling,"+0.0030 [+0.0007, +0.0053]",0.0216,0.0722,False,False,2.0,5
+imbalance,BoT-IoT,lgbm,Borderline-SMOTE,No handling,"+0.0026 [-0.0002, +0.0054]",0.0612,0.101,False,False,5.0,5
+imbalance,BoT-IoT,lgbm,SMOTENC,No handling,"+0.0028 [-0.0000, +0.0055]",0.0503,0.101,False,False,2.0,5
+imbalance,BoT-IoT,mlp_d,Class-weighted,No handling,"-0.0376 [-0.0581, -0.0171]",0.007,0.042,True,True,5.0,5
+imbalance,BoT-IoT,mlp_d,Focal loss,No handling,"+0.0004 [-0.0201, +0.0208]",0.964,1,False,False,5.0,5
+imbalance,BoT-IoT,mlp_d,Random oversampling,No handling,"-0.0034 [-0.0275, +0.0208]",0.718,1,False,False,5.0,5
+imbalance,BoT-IoT,mlp_d,SMOTE,No handling,"+0.0034 [-0.0090, +0.0159]",0.486,1,False,False,5.0,5
+imbalance,BoT-IoT,mlp_d,Borderline-SMOTE,No handling,"+0.0020 [-0.0079, +0.0118]",0.607,1,False,False,4.0,5
+imbalance,BoT-IoT,mlp_d,SMOTENC,No handling,"+0.0026 [-0.0130, +0.0183]",0.665,1,False,False,5.0,5
+imbalance,ToN-IoT,lgbm,Class-weighted,No handling,"-0.0211 [-0.0231, -0.0191]",0.000506,0.00253,True,True,3.0,3
+imbalance,ToN-IoT,lgbm,Random oversampling,No handling,"-0.0057 [-0.0088, -0.0026]",0.0156,0.0161,True,False,3.0,3
+imbalance,ToN-IoT,lgbm,SMOTE,No handling,"-0.0043 [-0.0059, -0.0027]",0.00728,0.0161,True,False,0.0,3
+imbalance,ToN-IoT,lgbm,Borderline-SMOTE,No handling,"-0.0069 [-0.0084, -0.0054]",0.00258,0.0103,True,False,2.0,3
+imbalance,ToN-IoT,lgbm,SMOTENC,No handling,"-0.0045 [-0.0060, -0.0031]",0.00538,0.0161,True,False,0.0,3
+imbalance,ToN-IoT,mlp_d,Class-weighted,No handling,"-0.0336 [-0.0418, -0.0254]",0.000337,0.00101,True,True,5.0,5
+imbalance,ToN-IoT,mlp_d,Focal loss,No handling,"-0.0016 [-0.0056, +0.0023]",0.319,0.319,False,False,3.0,5
+imbalance,ToN-IoT,mlp_d,Random oversampling,No handling,"-0.0197 [-0.0260, -0.0134]",0.000977,0.00195,True,True,5.0,5
+imbalance,ToN-IoT,mlp_d,SMOTE,No handling,"-0.0213 [-0.0260, -0.0166]",0.000238,0.000954,True,True,5.0,5
+imbalance,ToN-IoT,mlp_d,Borderline-SMOTE,No handling,"-0.0228 [-0.0271, -0.0184]",0.000127,0.000637,True,True,4.0,5
+imbalance,ToN-IoT,mlp_d,SMOTENC,No handling,"-0.0202 [-0.0229, -0.0175]",3.39e-05,0.000203,True,True,5.0,5
+imbalance,CICIoT2023,lgbm,Class-weighted,No handling,"-0.0199 [-0.0254, -0.0144]",0.00408,0.0204,True,True,,3
+imbalance,CICIoT2023,lgbm,Random oversampling,No handling,"+0.0033 [-0.0009, +0.0075]",0.076,0.304,False,False,,3
+imbalance,CICIoT2023,lgbm,SMOTE,No handling,"+0.0012 [-0.0010, +0.0033]",0.147,0.441,False,False,,3
+imbalance,CICIoT2023,lgbm,Borderline-SMOTE,No handling,"+0.0017 [-0.0015, +0.0049]",0.151,0.441,False,False,,3
+imbalance,CICIoT2023,lgbm,SMOTENC,No handling,"+0.0011 [-0.0015, +0.0036]",0.212,0.441,False,False,0.0,3
+imbalance,CICIoT2023,mlp_d,Class-weighted,No handling,"-0.0242 [-0.0299, -0.0186]",0.000289,0.00173,True,True,5.0,5
+imbalance,CICIoT2023,mlp_d,Focal loss,No handling,"-0.0050 [-0.0103, +0.0003]",0.0574,0.287,False,False,5.0,5
+imbalance,CICIoT2023,mlp_d,Random oversampling,No handling,"+0.0026 [-0.0051, +0.0103]",0.397,1,False,False,4.0,5
+imbalance,CICIoT2023,mlp_d,SMOTE,No handling,"-0.0033 [-0.0215, +0.0149]",0.641,1,False,False,4.0,5
+imbalance,CICIoT2023,mlp_d,Borderline-SMOTE,No handling,"+0.0027 [-0.0078, +0.0132]",0.513,1,False,False,5.0,5
+imbalance,CICIoT2023,mlp_d,SMOTENC,No handling,"+0.0014 [-0.0053, +0.0082]",0.586,1,False,False,5.0,5
+shortcut_ablation,UNSW-NB15,lgbm,all_ports,main,"+0.0060 [-0.0325, +0.0445]",0.572,1,False,False,,3
+shortcut_ablation,UNSW-NB15,lgbm,no_dst,main,"-0.0013 [-0.0319, +0.0292]",0.868,1,False,False,,3
+shortcut_ablation,UNSW-NB15,lgbm,no_ports,main,"-0.0010 [-0.0451, +0.0431]",0.933,1,False,False,,3
+shortcut_ablation,UNSW-NB15,lgbm,no_ttl,main,"+0.0061 [-0.0363, +0.0485]",0.599,1,False,False,,3
+shortcut_ablation,UNSW-NB15,mlp_d,all_ports,main,"-0.0070 [-0.0604, +0.0465]",0.63,0.981,False,False,,3
+shortcut_ablation,UNSW-NB15,mlp_d,no_dst,main,"-0.0236 [-0.0844, +0.0372]",0.237,0.948,False,True,,3
+shortcut_ablation,UNSW-NB15,mlp_d,no_ports,main,"-0.0106 [-0.0461, +0.0249]",0.327,0.981,False,True,,3
+shortcut_ablation,UNSW-NB15,mlp_d,no_ttl,main,"-0.0112 [-0.0592, +0.0368]",0.422,0.981,False,True,,3
+shortcut_ablation,BoT-IoT,lgbm,all_ports,main,"+0.0059 [+0.0010, +0.0109]",0.036,0.108,False,False,,3
+shortcut_ablation,BoT-IoT,lgbm,no_dst,main,"+0.0076 [+0.0032, +0.0120]",0.0178,0.0712,False,False,,3
+shortcut_ablation,BoT-IoT,lgbm,no_ports,main,"+0.0005 [-0.0039, +0.0050]",0.661,0.661,False,False,,3
+shortcut_ablation,BoT-IoT,lgbm,no_ttl,main,"+0.0022 [-0.0015, +0.0058]",0.124,0.248,False,False,,3
+shortcut_ablation,BoT-IoT,mlp_d,all_ports,main,"+0.0088 [-0.0169, +0.0345]",0.277,0.832,False,False,,3
+shortcut_ablation,BoT-IoT,mlp_d,no_dst,main,"+0.0086 [-0.0100, +0.0272]",0.184,0.737,False,False,,3
+shortcut_ablation,BoT-IoT,mlp_d,no_ports,main,"-0.0016 [-0.0123, +0.0092]",0.594,1,False,False,,3
+shortcut_ablation,BoT-IoT,mlp_d,no_ttl,main,"+0.0018 [-0.0225, +0.0262]",0.776,1,False,False,,3
+shortcut_ablation,ToN-IoT,lgbm,all_ports,main,"-0.0007 [-0.0013, -0.0001]",0.0396,0.158,False,False,,3
+shortcut_ablation,ToN-IoT,lgbm,no_dst,main,"-0.0003 [-0.0026, +0.0020]",0.634,0.634,False,False,,3
+shortcut_ablation,ToN-IoT,lgbm,no_ports,main,"-0.0012 [-0.0043, +0.0019]",0.23,0.46,False,False,,3
+shortcut_ablation,ToN-IoT,lgbm,no_ttl,main,"-0.0012 [-0.0034, +0.0010]",0.145,0.435,False,False,,3
+shortcut_ablation,ToN-IoT,mlp_d,all_ports,main,"-0.0007 [-0.0057, +0.0043]",0.612,1,False,False,,3
+shortcut_ablation,ToN-IoT,mlp_d,no_dst,main,"-0.0012 [-0.0078, +0.0054]",0.516,1,False,False,,3
+shortcut_ablation,ToN-IoT,mlp_d,no_ports,main,"-0.0023 [-0.0056, +0.0009]",0.09,0.36,False,False,,3
+shortcut_ablation,ToN-IoT,mlp_d,no_ttl,main,"-0.0011 [-0.0043, +0.0021]",0.278,0.833,False,False,,3
+shortcut_ablation,CICIoT2023,lgbm,no_artefact,main,"-0.0077 [-0.0093, -0.0060]",0.00241,0.00241,True,False,,3
+shortcut_ablation,CICIoT2023,mlp_d,no_artefact,main,"-0.0101 [-0.0340, +0.0138]",0.211,0.211,False,True,,3
+feature_selection,UNSW-NB15,mlp_d,top 25 %,all,"-0.0272 [-0.0786, +0.0243]",0.151,0.453,False,True,,3
+feature_selection,UNSW-NB15,mlp_d,top 50 %,all,"-0.0226 [-0.0820, +0.0367]",0.242,0.485,False,True,,3
+feature_selection,UNSW-NB15,mlp_d,top 75 %,all,"-0.0204 [-0.0908, +0.0501]",0.339,0.485,False,True,,3
+feature_selection,BoT-IoT,mlp_d,top 25 %,all,"-0.0165 [-0.0400, +0.0071]",0.0949,0.285,False,True,,3
+feature_selection,BoT-IoT,mlp_d,top 50 %,all,"+0.0032 [-0.0137, +0.0201]",0.498,0.997,False,False,,3
+feature_selection,BoT-IoT,mlp_d,top 75 %,all,"+0.0031 [-0.0173, +0.0235]",0.58,0.997,False,False,,3
+feature_selection,ToN-IoT,mlp_d,top 25 %,all,"-0.0096 [-0.0157, -0.0036]",0.0207,0.0413,True,False,,3
+feature_selection,ToN-IoT,mlp_d,top 50 %,all,"-0.0055 [-0.0069, -0.0042]",0.00319,0.00957,True,False,,3
+feature_selection,ToN-IoT,mlp_d,top 75 %,all,"-0.0024 [-0.0048, -0.0001]",0.0469,0.0469,True,False,,3
+feature_selection,CICIoT2023,mlp_d,top 25 %,all,"-0.1442 [-0.1625, -0.1259]",0.000865,0.00259,True,True,,3
+feature_selection,CICIoT2023,mlp_d,top 50 %,all,"-0.0542 [-0.0847, -0.0237]",0.0167,0.0334,True,True,,3
+feature_selection,CICIoT2023,mlp_d,top 75 %,all,"-0.0060 [-0.0382, +0.0262]",0.508,0.508,False,False,,3

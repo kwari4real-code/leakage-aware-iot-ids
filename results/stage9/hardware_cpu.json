@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-11-12T19:30:10Z",
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "cpu_count": 2,
+  "ram_gb": 12.7,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pyarrow": "23.0.1",
+    "sklearn": "1.6.1",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0",
+    "torch": "2.14.1+cpu",
+    "xgboost": "3.4.1",
+    "lightgbm": "4.6.0",
+    "imblearn": "0.14.2",
+    "statsmodels": "0.15.0",
+    "optuna": "5.0.0",
+    "shap": "0.54.1"
+  },
+  "cuda_available": false,
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "logical_cpus": 2,
+  "gpu": null
+}
