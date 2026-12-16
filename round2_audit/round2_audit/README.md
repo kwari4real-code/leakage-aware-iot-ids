@@ -1,6 +1,7 @@
+Deep Neural Networks and Tree Ensembles for Imbalanced Multiclass IoT Intrusion Detection Under Data Leakage Safeguards
 # Round-2 revision analyses (Scientific Reports, second revision)
 
-These files answer Reviewer 6 in the second round of review. No model was retrained: every number was computed
+These files answer Reviewer in the second round of review. No model was retrained: every number was computed
 from the frozen splits and the saved outputs of the existing runs.
 
 | File | Purpose | Manuscript |
